@@ -1,16 +1,40 @@
-Welcome to the Ring-of-Fire wiki!
-
-Here is a short description of the first steps in the Telegram group. 
+Ring-of-Fire Quicksheet
 
 ## Why?
-To strengthen cooperation and form strong partnerships, we have devised the concept of a ring of nodes, which we dubbed The Ring of Fire. It serves as a template to bring node runners together and lift each other up. For more details read the full GitHub description here:
-https://github.com/Czino/ring-of-fire
+To strengthen cooperation and form strong partnerships, make a template to bring node runners together and lift each other up.
+ For more details read the full GitHub description here: [https://github.com/Czino/ring-of-fire](https://github.com/Czino/ring-of-fire)
 
-## How
 ## What?
-![testImage](https://github.com/Czino/ring-of-fire/blob/main/images/pollHelp.png?raw=true)
+We create small ring Mini-Groups (aka a Ring) in Telegram to organize themselves to create and balance channels between them. Keep the main group in [Telegram](https://t.me/joinchat/Uao0Z_hBequXkeB0) for any question on Lightning and/or a place where the Mini-groups can come ask for help/advice
+
+## When?
+Constantly. Rings-groups (the mini Telegram groups) are prepared in advance, so people who want to join a Ring, join that mini-group for that Ring until enough participants have joined to go to action. 
+
+## Where?
+[Telegram](https://t.me/joinchat/Uao0Z_hBequXkeB0)
+
+## How?
+![Flowchart to join RingGroup](https://github.com/Czino/ring-of-fire/blob/main/images/JoinRing_horizontal.png?raw=true)
+1. Join the [Rings-of-Fire main group](https://t.me/joinchat/Uao0Z_hBequXkeB0) (probably you did, that is why you are here?)
+2. Look for the [pinned message](https://t.me/c/1370109031/8246) there you will see a list of Ring sizes 
+![Poll list in Telegram pinned message](https://github.com/Czino/ring-of-fire/blob/main/images/pollList.png?raw=true) 
+3. Check here if you can find a Group/Ring of which the size corresponds to the amount of Sats you want to commit.
+> *If you find a size that suits you proceed with step 4.
+> *If you don't see a size that suits you, call out in the main group that a poll should be made for your preference. This will be added to the pinned message as seen in point 2.
+4. Click the link relative to the (size of ring) you want to join. The Poll will look similar to this:
+![Poll for the Ring you want to join](https://github.com/Czino/ring-of-fire/blob/main/images/pollBlanco.png?raw=true)
+5. Select `Yes, I will join` 
+![Yes I will join clicked](https://github.com/Czino/ring-of-fire/blob/main/images/pollAnswer.png?raw=true)
+_A red cross will be shown, don't be thrown off by that._
+> * You see the link -> Jump to step 7
+> * You didn't see the link -> proceed do step 6
+6. If the link didn't show, or disappeared before you were able to click it. Click on the lightbulb, the URL should pop-up now as described in 5. 
+![LightBulb](https://github.com/Czino/ring-of-fire/blob/main/images/pollLightBulb2.png?raw=true)
+7. You should have arrived in your new Ring :) 
+
+This help is also available as a [short help under each poll](https://t.me/c/1370109031/10363), so there is no need to come back here for these steps. 
+![Help link in Telegram](https://github.com/Czino/ring-of-fire/blob/main/images/pollHelpLinkFramed.png?raw=true)
 
 
-## Where? 
-You arrived in the group and are looking
-https://github.com/Czino/ring-of-fire/blob/main/images/pollHelp.png?raw=true
+
+ 
