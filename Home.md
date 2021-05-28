@@ -14,6 +14,7 @@ Constantly. Rings-groups (the mini Telegram groups) are prepared in advance, so 
 [Telegram](https://t.me/joinchat/Uao0Z_hBequXkeB0)
 
 ## How?
+### Join a Ring
 ![Flowchart to join RingGroup](https://github.com/Czino/ring-of-fire/blob/main/images/JoinRing_horizontal.png?raw=true)
 1. Join the [Rings-of-Fire main group](https://t.me/joinchat/Uao0Z_hBequXkeB0) (probably you did, that is why you are here?)
 2. Look for the [pinned message](https://t.me/c/1370109031/8246) there you will see a list of Ring sizes 
