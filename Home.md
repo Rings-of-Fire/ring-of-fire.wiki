@@ -2,7 +2,7 @@ Ring-of-Fire Quicksheet
 
 ## Why?
 To strengthen cooperation and form strong partnerships, make a template to bring node runners together and lift each other up.
- For more details read the full GitHub description here: [https://github.com/Czino/ring-of-fire](https://github.com/Czino/ring-of-fire)
+ For more details read the full GitHub description here: [https://github.com/Rings-of-Fire/ring-of-fire](https://github.com/Rings-of-Fire/ring-of-fire)
 
 ## What?
 We create small ring Mini-Groups (aka a Ring) in Telegram to organize themselves to create and balance channels between them. Keep the main group in [Telegram](https://t.me/joinchat/Uao0Z_hBequXkeB0) for any question on Lightning and/or a place where the Mini-groups can come ask for help/advice
