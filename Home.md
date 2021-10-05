@@ -14,7 +14,22 @@ Constantly. Rings-groups (the mini Telegram groups) are prepared in advance, so 
 [Telegram](https://t.me/joinchat/Uao0Z_hBequXkeB0)
 
 ## How?
+### Become a RingLeader
+In the past we used to create polls for different sizes of groups. This worked like a charm in the times that this concept was new. But since [LN+](https://lightningnetwork.plus/about) made it a lot easier to form whatever liquidity swap form one preferred (within on without the social coordination we can find here amongst ourselves), so it also changed the time preference of a lot of node operators. 
+
+Therefore we want to give the control of the whole group also more to align with the possibilities: You, not we, will create `Pleb Pulled and Promoted` rings.
+
+1. You decide which size of channel you want to use for the ring
+2. You create a TG group for yourself (and your future Ring members)
+3. Share the link to that group in the main [Rings-of-Fire](https://t.me/joinchat/Uao0Z_hBequXkeB0) group and shill it how hard you want.
+
+You can decide to do it with or without initial balancing, via LN+, with igniter script or old school via lncli, you can even put your own requirements for participants to join. The Ring is yours, we only give you a platform to `Promote`, you are `the Pleb that Pulls` that ring :) 
+
+
 ### Join a Ring
+#### Join a `Pleb Pulled and Promoted` group 
+
+#### Poll (Legacy)
 ![Flowchart to join RingGroup](https://github.com/Czino/ring-of-fire/blob/main/images/JoinRing_horizontal.png?raw=true)
 1. Join the [Rings-of-Fire main group](https://t.me/joinchat/Uao0Z_hBequXkeB0) (probably you did, that is why you are here?)
 2. Look for the [pinned message](https://t.me/c/1370109031/8246) there you will see a list of Ring sizes 
