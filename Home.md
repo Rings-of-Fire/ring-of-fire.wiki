@@ -20,15 +20,21 @@ In the past we used to create polls for different sizes of groups. This worked l
 Therefore we want to give the control of the whole group also more to align with the possibilities: You, not we, will create `Pleb Pulled and Promoted` rings.
 
 1. You decide which size of channel you want to use for the ring
-2. You create a TG group for yourself (and your future Ring members)
+2. You create a TG group for yourself (and your future Ring members) 
 3. Share the link to that group in the main [Rings-of-Fire](https://t.me/joinchat/Uao0Z_hBequXkeB0) group and shill it how hard you want.
 
-You can decide to do it with or without initial balancing, via LN+, with igniter script or old school via lncli, you can even put your own requirements for participants to join. The Ring is yours, we only give you a platform to `Promote`, you are `the Pleb that Pulls` that ring :) 
+You can decide to do it with or without initial balancing, via LN+, with igniter script or old school via lncli, you can even put your own requirements for participants to join. The Ring is yours, we only give you a platform to `Promote`, you are `the Pleb that Pulls` that ring :)
+Do keep in mind that you are the RingLeader, all the organizing is on you, but we are a community so feel free to ask for help or advice at any time! 
 
+Everyone is allowed to just make an LN+ liquidity swap without making a group, but we will not pin those in the messages, that is for yourselves. We want to offer especially the community, so you can communicate with your peers in a later point in time as well.
 
 ### Join a Ring
 #### Join a `Pleb Pulled and Promoted` group 
+If you don't feel ready to become a RingLeader, check the pinned message for any `Pleb Pulled and Promoted` groups/links. And simply join there.
 
+When no such Ring offers are up, feel free to ask/say what Ringsize you are looking for, maybe someone will step up. 
+
+maybe there are some polls available still as well -> 
 #### Poll (Legacy)
 ![Flowchart to join RingGroup](https://github.com/Czino/ring-of-fire/blob/main/images/JoinRing_horizontal.png?raw=true)
 1. Join the [Rings-of-Fire main group](https://t.me/joinchat/Uao0Z_hBequXkeB0) (probably you did, that is why you are here?)
